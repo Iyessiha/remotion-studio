@@ -1,0 +1,16 @@
+{
+  "_": "Durées des plans (s) de chaque épisode. Lu par src/Saison2 (vidéo) et scripts/music_s2.py (musique calée sur les coupes).",
+  "overlap": 0.4,
+  "episodes": [
+    { "id": "S2-01-Manifeste", "mood": "warm", "key": 0, "beats": [3.4, 3.0, 3.0, 3.0, 3.0, 3.2, 4.8] },
+    { "id": "S2-02-Coulisses", "mood": "groove", "key": 2, "beats": [3.0, 3.2, 3.2, 3.2, 3.8, 3.0, 4.8] },
+    { "id": "S2-03-FauxProfils", "mood": "warm", "key": -3, "beats": [3.0, 3.2, 3.2, 3.2, 3.2, 3.2, 3.4, 4.8] },
+    { "id": "S2-04-Flags", "mood": "groove", "key": 5, "beats": [2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 2.8, 4.6] },
+    { "id": "S2-05-Protections", "mood": "groove", "key": -2, "beats": [3.0, 3.2, 3.2, 3.2, 3.2, 3.0, 4.8] },
+    { "id": "S2-06-Intentions", "mood": "warm", "key": 3, "beats": [3.4, 4.4, 3.2, 4.8] },
+    { "id": "S2-07-Voix", "mood": "tender", "key": 0, "beats": [3.2, 4.6, 3.8, 3.0, 4.8] },
+    { "id": "S2-08-Motifs", "mood": "groove", "key": 7, "beats": [2.8, 6.2, 3.2, 4.8] },
+    { "id": "S2-09-LikeQuiCompte", "mood": "groove", "key": 4, "beats": [3.2, 4.0, 2.8, 3.6, 4.8] },
+    { "id": "S2-10-Lettre", "mood": "tender", "key": -5, "beats": [14.0, 3.2, 5.0] }
+  ]
+}
